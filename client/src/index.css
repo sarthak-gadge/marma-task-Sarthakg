@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Figma ke background se match karne ke liye */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white;
+}
